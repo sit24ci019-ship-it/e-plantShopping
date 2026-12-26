@@ -13,7 +13,7 @@ function AboutUs() {
 
       <p>
         We offer a wide variety of indoor plants, aromatic plants,
-        and medicinal plants to bring nature closer to your home.
+        medicinal plants, and decorative plants.
       </p>
 
       <p>
