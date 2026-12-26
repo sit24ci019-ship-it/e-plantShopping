@@ -1,52 +1,21 @@
-# Paradise Nursery Shopping Application
+# e-plantShopping
 
-## About the Project
+## Paradise Nursery Shopping Application
 
-Paradise Nursery is an online plant shopping application developed using React.js. It allows users to explore different plants, add products to their shopping cart, update quantities, and view the total price.
+e-plantShopping is an online plant shopping application developed using React and Redux Toolkit.
 
-## Features
+### Features
+- Browse plants from multiple categories.
+- View plant images, names, descriptions and prices.
+- Add plants to the shopping cart.
+- Increase or decrease plant quantities.
+- Remove plants from the cart.
+- View the total shopping cart cost.
+- Continue shopping and checkout.
 
-- Home page with welcome section
-- About Us section
-- Aromatic Plants category
-- Medicinal Plants category
-- Plant product cards with images and prices
-- Add to Cart functionality
-- Increase and decrease product quantities
-- Remove products from cart
-- Dynamic cart item count
-- Automatic total price calculation
-- Continue Shopping option
-
-## Technologies Used
-
+### Technologies Used
 - React.js
-- Vite
 - JavaScript
-- CSS
 - Redux Toolkit
-- React Redux
-- Lucide React
-- Git and GitHub
-
-## Installation
-
-1. Clone the repository.
-2. Open the project folder in VS Code.
-3. Install dependencies:
-
-   npm install
-
-4. Start the development server:
-
-   npm run dev
-
-5. Open the local URL displayed in the terminal.
-
-## Project Name
-
-Paradise Nursery Shopping Application
-
-## Author
-
-Your Name
+- HTML
+- CSS
