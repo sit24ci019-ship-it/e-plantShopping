@@ -1,22 +1,26 @@
+
 import React from "react";
 
 function AboutUs() {
   return (
-    <section className="about-section" id="about">
-      <div className="about-content">
-        <span className="eyebrow">WELCOME TO PARADISE NURSERY</span>
-        <h2>Growing Happiness, One Plant at a Time</h2>
-        <p>
-          Paradise Nursery brings you closer to nature with a beautiful
-          collection of aromatic and medicinal plants. We believe every
-          home deserves a little greenery.
-        </p>
-        <p>
-          Discover your favourite plants and create a fresh, peaceful
-          environment with us.
-        </p>
-      </div>
-    </section>
+    <div className="about-us-container">
+      <h2>About Paradise Nursery</h2>
+
+      <p>
+        Welcome to Paradise Nursery, your one-stop destination
+        for beautiful and healthy plants.
+      </p>
+
+      <p>
+        We offer a wide variety of indoor plants, aromatic plants,
+        and medicinal plants to bring nature closer to your home.
+      </p>
+
+      <p>
+        Our mission is to make plant shopping easy and enjoyable
+        while encouraging everyone to create a greener environment.
+      </p>
+    </div>
   );
 }
 
